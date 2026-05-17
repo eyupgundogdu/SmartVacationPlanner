@@ -1,0 +1,3782 @@
+[
+  {
+    "id": 1,
+    "city": "Riga",
+    "name": "Riga National Museum",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 2,
+    "city": "Riga",
+    "name": "Riga History Museum",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 3,
+    "city": "Riga",
+    "name": "Riga Art Gallery",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 4,
+    "city": "Riga",
+    "name": "Riga Old Town Tour",
+    "category": "Culture",
+    "cost": 15.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 5,
+    "city": "Riga",
+    "name": "Riga Castle Visit",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 6,
+    "city": "Riga",
+    "name": "Riga Cathedral",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 7,
+    "city": "Riga",
+    "name": "Riga Archaeology Museum",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 8,
+    "city": "Riga",
+    "name": "Riga Modern Art Center",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 9,
+    "city": "Riga",
+    "name": "Riga War Memorial",
+    "category": "Culture",
+    "cost": 15.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 10,
+    "city": "Riga",
+    "name": "Riga Historic Ruins",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 11,
+    "city": "Riga",
+    "name": "Riga Heritage Site",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 12,
+    "city": "Riga",
+    "name": "Riga Science Museum",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 13,
+    "city": "Riga",
+    "name": "Riga Folk Museum",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 14,
+    "city": "Riga",
+    "name": "Riga Architecture Tour",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 15,
+    "city": "Riga",
+    "name": "Riga Opera House",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 16,
+    "city": "Riga",
+    "name": "Riga City Monument",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 17,
+    "city": "Riga",
+    "name": "Riga Royal Palace",
+    "category": "Culture",
+    "cost": 15.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 18,
+    "city": "Riga",
+    "name": "Riga Historic Library",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 19,
+    "city": "Riga",
+    "name": "Riga Classic Theater",
+    "category": "Culture",
+    "cost": 15.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 20,
+    "city": "Riga",
+    "name": "Riga Cultural Center",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 21,
+    "city": "Riga",
+    "name": "Riga Underground Tour",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 22,
+    "city": "Riga",
+    "name": "Riga City Park",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 23,
+    "city": "Riga",
+    "name": "Riga River Cruise",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 24,
+    "city": "Riga",
+    "name": "Riga Botanical Garden",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 25,
+    "city": "Riga",
+    "name": "Riga Forest Hike",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 26,
+    "city": "Riga",
+    "name": "Riga Lake Picnic",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 27,
+    "city": "Riga",
+    "name": "Riga Hill Viewpoint",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 28,
+    "city": "Riga",
+    "name": "Riga Nature Reserve",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 29,
+    "city": "Riga",
+    "name": "Riga Coastal Walk",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 30,
+    "city": "Riga",
+    "name": "Riga Zoo Visit",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 31,
+    "city": "Riga",
+    "name": "Riga Aquarium",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 32,
+    "city": "Riga",
+    "name": "Riga Island Tour",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 33,
+    "city": "Riga",
+    "name": "Riga Mountain Bike Trail",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 34,
+    "city": "Riga",
+    "name": "Riga Waterfall Visit",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 35,
+    "city": "Riga",
+    "name": "Riga Sunset Point",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 36,
+    "city": "Riga",
+    "name": "Riga Bird Watching",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 37,
+    "city": "Riga",
+    "name": "Riga Eco Trail",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 38,
+    "city": "Riga",
+    "name": "Riga National Park",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 39,
+    "city": "Riga",
+    "name": "Riga Green Valley",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 40,
+    "city": "Riga",
+    "name": "Riga Cave Exploration",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 41,
+    "city": "Riga",
+    "name": "Riga Wildlife Park",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 42,
+    "city": "Riga",
+    "name": "Riga Spring Gardens",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 43,
+    "city": "Riga",
+    "name": "Riga Skyline Bar",
+    "category": "Nightlife",
+    "cost": 50.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 44,
+    "city": "Riga",
+    "name": "Riga Pub Crawl",
+    "category": "Nightlife",
+    "cost": 23.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 45,
+    "city": "Riga",
+    "name": "Riga Underground Club",
+    "category": "Nightlife",
+    "cost": 25.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 46,
+    "city": "Riga",
+    "name": "Riga Jazz Lounge",
+    "category": "Nightlife",
+    "cost": 44.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 47,
+    "city": "Riga",
+    "name": "Riga Street Food Market",
+    "category": "Nightlife",
+    "cost": 35.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 48,
+    "city": "Riga",
+    "name": "Riga Rooftop Party",
+    "category": "Nightlife",
+    "cost": 35.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 49,
+    "city": "Riga",
+    "name": "Riga Craft Brewery",
+    "category": "Nightlife",
+    "cost": 26.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 50,
+    "city": "Riga",
+    "name": "Riga Cocktail Lounge",
+    "category": "Nightlife",
+    "cost": 39.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 51,
+    "city": "Riga",
+    "name": "Riga Night Market",
+    "category": "Nightlife",
+    "cost": 41.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 52,
+    "city": "Riga",
+    "name": "Riga Comedy Club",
+    "category": "Nightlife",
+    "cost": 37.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 53,
+    "city": "Riga",
+    "name": "Riga Dance Hall",
+    "category": "Nightlife",
+    "cost": 33.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 54,
+    "city": "Riga",
+    "name": "Riga Beach Club",
+    "category": "Nightlife",
+    "cost": 38.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 55,
+    "city": "Riga",
+    "name": "Riga Night Cruise",
+    "category": "Nightlife",
+    "cost": 31.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 56,
+    "city": "Riga",
+    "name": "Riga Speakeasy Bar",
+    "category": "Nightlife",
+    "cost": 25.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 57,
+    "city": "Riga",
+    "name": "Riga Techno Club",
+    "category": "Nightlife",
+    "cost": 40.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 58,
+    "city": "Riga",
+    "name": "Riga Wine Tasting",
+    "category": "Nightlife",
+    "cost": 49.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 59,
+    "city": "Riga",
+    "name": "Riga Karaoke Night",
+    "category": "Nightlife",
+    "cost": 23.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 60,
+    "city": "Riga",
+    "name": "Riga Casino",
+    "category": "Nightlife",
+    "cost": 17.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 61,
+    "city": "Riga",
+    "name": "Riga Night Walking Tour",
+    "category": "Nightlife",
+    "cost": 48.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 62,
+    "city": "Riga",
+    "name": "Riga Concert Arena",
+    "category": "Nightlife",
+    "cost": 37.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 63,
+    "city": "Riga",
+    "name": "Riga Late Night Diner",
+    "category": "Nightlife",
+    "cost": 32.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 64,
+    "city": "Riga",
+    "name": "Riga Grand Mall",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 65,
+    "city": "Riga",
+    "name": "Riga Vintage Flea Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 66,
+    "city": "Riga",
+    "name": "Riga Boutique Street",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 67,
+    "city": "Riga",
+    "name": "Riga Designer Outlet",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 68,
+    "city": "Riga",
+    "name": "Riga Local Craft Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 69,
+    "city": "Riga",
+    "name": "Riga Antique Shop",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 70,
+    "city": "Riga",
+    "name": "Riga Souvenir District",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 71,
+    "city": "Riga",
+    "name": "Riga Farmers Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 72,
+    "city": "Riga",
+    "name": "Riga Luxury Avenue",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 73,
+    "city": "Riga",
+    "name": "Riga Electronics Hub",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 74,
+    "city": "Riga",
+    "name": "Riga Book Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 75,
+    "city": "Riga",
+    "name": "Riga Artisan Quarter",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 76,
+    "city": "Riga",
+    "name": "Riga Fashion Square",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 77,
+    "city": "Riga",
+    "name": "Riga Jewelry Bazaar",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 78,
+    "city": "Riga",
+    "name": "Riga Spice Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 79,
+    "city": "Riga",
+    "name": "Riga Thrift Store",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 80,
+    "city": "Riga",
+    "name": "Riga Pop-up Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 81,
+    "city": "Riga",
+    "name": "Riga Shoe District",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 82,
+    "city": "Riga",
+    "name": "Riga Department Store",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 83,
+    "city": "Riga",
+    "name": "Riga Pedestrian Street",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 84,
+    "city": "Riga",
+    "name": "Riga Sunday Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 85,
+    "city": "Berlin",
+    "name": "Berlin National Museum",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 86,
+    "city": "Berlin",
+    "name": "Berlin History Museum",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 87,
+    "city": "Berlin",
+    "name": "Berlin Art Gallery",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 88,
+    "city": "Berlin",
+    "name": "Berlin Old Town Tour",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 89,
+    "city": "Berlin",
+    "name": "Berlin Castle Visit",
+    "category": "Culture",
+    "cost": 15.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 90,
+    "city": "Berlin",
+    "name": "Berlin Cathedral",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 91,
+    "city": "Berlin",
+    "name": "Berlin Archaeology Museum",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 92,
+    "city": "Berlin",
+    "name": "Berlin Modern Art Center",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 93,
+    "city": "Berlin",
+    "name": "Berlin War Memorial",
+    "category": "Culture",
+    "cost": 15.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 94,
+    "city": "Berlin",
+    "name": "Berlin Historic Ruins",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 95,
+    "city": "Berlin",
+    "name": "Berlin Heritage Site",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 96,
+    "city": "Berlin",
+    "name": "Berlin Science Museum",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 97,
+    "city": "Berlin",
+    "name": "Berlin Folk Museum",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 98,
+    "city": "Berlin",
+    "name": "Berlin Architecture Tour",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 99,
+    "city": "Berlin",
+    "name": "Berlin Opera House",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 100,
+    "city": "Berlin",
+    "name": "Berlin City Monument",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 101,
+    "city": "Berlin",
+    "name": "Berlin Royal Palace",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 102,
+    "city": "Berlin",
+    "name": "Berlin Historic Library",
+    "category": "Culture",
+    "cost": 15.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 103,
+    "city": "Berlin",
+    "name": "Berlin Classic Theater",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 104,
+    "city": "Berlin",
+    "name": "Berlin Cultural Center",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 105,
+    "city": "Berlin",
+    "name": "Berlin Underground Tour",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 106,
+    "city": "Berlin",
+    "name": "Berlin City Park",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 107,
+    "city": "Berlin",
+    "name": "Berlin River Cruise",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 108,
+    "city": "Berlin",
+    "name": "Berlin Botanical Garden",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 109,
+    "city": "Berlin",
+    "name": "Berlin Forest Hike",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 110,
+    "city": "Berlin",
+    "name": "Berlin Lake Picnic",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 111,
+    "city": "Berlin",
+    "name": "Berlin Hill Viewpoint",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 112,
+    "city": "Berlin",
+    "name": "Berlin Nature Reserve",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 113,
+    "city": "Berlin",
+    "name": "Berlin Coastal Walk",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 114,
+    "city": "Berlin",
+    "name": "Berlin Zoo Visit",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 115,
+    "city": "Berlin",
+    "name": "Berlin Aquarium",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 116,
+    "city": "Berlin",
+    "name": "Berlin Island Tour",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 117,
+    "city": "Berlin",
+    "name": "Berlin Mountain Bike Trail",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 118,
+    "city": "Berlin",
+    "name": "Berlin Waterfall Visit",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 119,
+    "city": "Berlin",
+    "name": "Berlin Sunset Point",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 120,
+    "city": "Berlin",
+    "name": "Berlin Bird Watching",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 121,
+    "city": "Berlin",
+    "name": "Berlin Eco Trail",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 122,
+    "city": "Berlin",
+    "name": "Berlin National Park",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 123,
+    "city": "Berlin",
+    "name": "Berlin Green Valley",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 124,
+    "city": "Berlin",
+    "name": "Berlin Cave Exploration",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 125,
+    "city": "Berlin",
+    "name": "Berlin Wildlife Park",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 126,
+    "city": "Berlin",
+    "name": "Berlin Spring Gardens",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 127,
+    "city": "Berlin",
+    "name": "Berlin Skyline Bar",
+    "category": "Nightlife",
+    "cost": 48.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 128,
+    "city": "Berlin",
+    "name": "Berlin Pub Crawl",
+    "category": "Nightlife",
+    "cost": 42.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 129,
+    "city": "Berlin",
+    "name": "Berlin Underground Club",
+    "category": "Nightlife",
+    "cost": 40.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 130,
+    "city": "Berlin",
+    "name": "Berlin Jazz Lounge",
+    "category": "Nightlife",
+    "cost": 16.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 131,
+    "city": "Berlin",
+    "name": "Berlin Street Food Market",
+    "category": "Nightlife",
+    "cost": 19.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 132,
+    "city": "Berlin",
+    "name": "Berlin Rooftop Party",
+    "category": "Nightlife",
+    "cost": 21.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 133,
+    "city": "Berlin",
+    "name": "Berlin Craft Brewery",
+    "category": "Nightlife",
+    "cost": 41.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 134,
+    "city": "Berlin",
+    "name": "Berlin Cocktail Lounge",
+    "category": "Nightlife",
+    "cost": 37.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 135,
+    "city": "Berlin",
+    "name": "Berlin Night Market",
+    "category": "Nightlife",
+    "cost": 30.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 136,
+    "city": "Berlin",
+    "name": "Berlin Comedy Club",
+    "category": "Nightlife",
+    "cost": 39.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 137,
+    "city": "Berlin",
+    "name": "Berlin Dance Hall",
+    "category": "Nightlife",
+    "cost": 30.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 138,
+    "city": "Berlin",
+    "name": "Berlin Beach Club",
+    "category": "Nightlife",
+    "cost": 47.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 139,
+    "city": "Berlin",
+    "name": "Berlin Night Cruise",
+    "category": "Nightlife",
+    "cost": 24.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 140,
+    "city": "Berlin",
+    "name": "Berlin Speakeasy Bar",
+    "category": "Nightlife",
+    "cost": 29.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 141,
+    "city": "Berlin",
+    "name": "Berlin Techno Club",
+    "category": "Nightlife",
+    "cost": 30.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 142,
+    "city": "Berlin",
+    "name": "Berlin Wine Tasting",
+    "category": "Nightlife",
+    "cost": 48.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 143,
+    "city": "Berlin",
+    "name": "Berlin Karaoke Night",
+    "category": "Nightlife",
+    "cost": 23.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 144,
+    "city": "Berlin",
+    "name": "Berlin Casino",
+    "category": "Nightlife",
+    "cost": 20.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 145,
+    "city": "Berlin",
+    "name": "Berlin Night Walking Tour",
+    "category": "Nightlife",
+    "cost": 37.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 146,
+    "city": "Berlin",
+    "name": "Berlin Concert Arena",
+    "category": "Nightlife",
+    "cost": 38.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 147,
+    "city": "Berlin",
+    "name": "Berlin Late Night Diner",
+    "category": "Nightlife",
+    "cost": 36.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 148,
+    "city": "Berlin",
+    "name": "Berlin Grand Mall",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 149,
+    "city": "Berlin",
+    "name": "Berlin Vintage Flea Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 150,
+    "city": "Berlin",
+    "name": "Berlin Boutique Street",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 151,
+    "city": "Berlin",
+    "name": "Berlin Designer Outlet",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 152,
+    "city": "Berlin",
+    "name": "Berlin Local Craft Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 153,
+    "city": "Berlin",
+    "name": "Berlin Antique Shop",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 154,
+    "city": "Berlin",
+    "name": "Berlin Souvenir District",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 155,
+    "city": "Berlin",
+    "name": "Berlin Farmers Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 156,
+    "city": "Berlin",
+    "name": "Berlin Luxury Avenue",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 157,
+    "city": "Berlin",
+    "name": "Berlin Electronics Hub",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 158,
+    "city": "Berlin",
+    "name": "Berlin Book Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 159,
+    "city": "Berlin",
+    "name": "Berlin Artisan Quarter",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 160,
+    "city": "Berlin",
+    "name": "Berlin Fashion Square",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 161,
+    "city": "Berlin",
+    "name": "Berlin Jewelry Bazaar",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 162,
+    "city": "Berlin",
+    "name": "Berlin Spice Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 163,
+    "city": "Berlin",
+    "name": "Berlin Thrift Store",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 164,
+    "city": "Berlin",
+    "name": "Berlin Pop-up Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 165,
+    "city": "Berlin",
+    "name": "Berlin Shoe District",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 166,
+    "city": "Berlin",
+    "name": "Berlin Department Store",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 167,
+    "city": "Berlin",
+    "name": "Berlin Pedestrian Street",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 168,
+    "city": "Berlin",
+    "name": "Berlin Sunday Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 169,
+    "city": "Istanbul",
+    "name": "Istanbul National Museum",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 170,
+    "city": "Istanbul",
+    "name": "Istanbul History Museum",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 171,
+    "city": "Istanbul",
+    "name": "Istanbul Art Gallery",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 172,
+    "city": "Istanbul",
+    "name": "Istanbul Old Town Tour",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 173,
+    "city": "Istanbul",
+    "name": "Istanbul Castle Visit",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 174,
+    "city": "Istanbul",
+    "name": "Istanbul Cathedral",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 175,
+    "city": "Istanbul",
+    "name": "Istanbul Archaeology Museum",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 176,
+    "city": "Istanbul",
+    "name": "Istanbul Modern Art Center",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 177,
+    "city": "Istanbul",
+    "name": "Istanbul War Memorial",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 178,
+    "city": "Istanbul",
+    "name": "Istanbul Historic Ruins",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 179,
+    "city": "Istanbul",
+    "name": "Istanbul Heritage Site",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 180,
+    "city": "Istanbul",
+    "name": "Istanbul Science Museum",
+    "category": "Culture",
+    "cost": 15.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 181,
+    "city": "Istanbul",
+    "name": "Istanbul Folk Museum",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 182,
+    "city": "Istanbul",
+    "name": "Istanbul Architecture Tour",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 183,
+    "city": "Istanbul",
+    "name": "Istanbul Opera House",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 184,
+    "city": "Istanbul",
+    "name": "Istanbul City Monument",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 185,
+    "city": "Istanbul",
+    "name": "Istanbul Royal Palace",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 186,
+    "city": "Istanbul",
+    "name": "Istanbul Historic Library",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 187,
+    "city": "Istanbul",
+    "name": "Istanbul Classic Theater",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 188,
+    "city": "Istanbul",
+    "name": "Istanbul Cultural Center",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 189,
+    "city": "Istanbul",
+    "name": "Istanbul Underground Tour",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 190,
+    "city": "Istanbul",
+    "name": "Istanbul City Park",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 191,
+    "city": "Istanbul",
+    "name": "Istanbul River Cruise",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 192,
+    "city": "Istanbul",
+    "name": "Istanbul Botanical Garden",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 193,
+    "city": "Istanbul",
+    "name": "Istanbul Forest Hike",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 194,
+    "city": "Istanbul",
+    "name": "Istanbul Lake Picnic",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 195,
+    "city": "Istanbul",
+    "name": "Istanbul Hill Viewpoint",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 196,
+    "city": "Istanbul",
+    "name": "Istanbul Nature Reserve",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 197,
+    "city": "Istanbul",
+    "name": "Istanbul Coastal Walk",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 198,
+    "city": "Istanbul",
+    "name": "Istanbul Zoo Visit",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 199,
+    "city": "Istanbul",
+    "name": "Istanbul Aquarium",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 200,
+    "city": "Istanbul",
+    "name": "Istanbul Island Tour",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 201,
+    "city": "Istanbul",
+    "name": "Istanbul Mountain Bike Trail",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 202,
+    "city": "Istanbul",
+    "name": "Istanbul Waterfall Visit",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 203,
+    "city": "Istanbul",
+    "name": "Istanbul Sunset Point",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 204,
+    "city": "Istanbul",
+    "name": "Istanbul Bird Watching",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 205,
+    "city": "Istanbul",
+    "name": "Istanbul Eco Trail",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 206,
+    "city": "Istanbul",
+    "name": "Istanbul National Park",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 207,
+    "city": "Istanbul",
+    "name": "Istanbul Green Valley",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 208,
+    "city": "Istanbul",
+    "name": "Istanbul Cave Exploration",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 209,
+    "city": "Istanbul",
+    "name": "Istanbul Wildlife Park",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 210,
+    "city": "Istanbul",
+    "name": "Istanbul Spring Gardens",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 211,
+    "city": "Istanbul",
+    "name": "Istanbul Skyline Bar",
+    "category": "Nightlife",
+    "cost": 41.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 212,
+    "city": "Istanbul",
+    "name": "Istanbul Pub Crawl",
+    "category": "Nightlife",
+    "cost": 23.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 213,
+    "city": "Istanbul",
+    "name": "Istanbul Underground Club",
+    "category": "Nightlife",
+    "cost": 20.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 214,
+    "city": "Istanbul",
+    "name": "Istanbul Jazz Lounge",
+    "category": "Nightlife",
+    "cost": 26.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 215,
+    "city": "Istanbul",
+    "name": "Istanbul Street Food Market",
+    "category": "Nightlife",
+    "cost": 22.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 216,
+    "city": "Istanbul",
+    "name": "Istanbul Rooftop Party",
+    "category": "Nightlife",
+    "cost": 21.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 217,
+    "city": "Istanbul",
+    "name": "Istanbul Craft Brewery",
+    "category": "Nightlife",
+    "cost": 22.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 218,
+    "city": "Istanbul",
+    "name": "Istanbul Cocktail Lounge",
+    "category": "Nightlife",
+    "cost": 38.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 219,
+    "city": "Istanbul",
+    "name": "Istanbul Night Market",
+    "category": "Nightlife",
+    "cost": 42.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 220,
+    "city": "Istanbul",
+    "name": "Istanbul Comedy Club",
+    "category": "Nightlife",
+    "cost": 45.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 221,
+    "city": "Istanbul",
+    "name": "Istanbul Dance Hall",
+    "category": "Nightlife",
+    "cost": 36.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 222,
+    "city": "Istanbul",
+    "name": "Istanbul Beach Club",
+    "category": "Nightlife",
+    "cost": 46.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 223,
+    "city": "Istanbul",
+    "name": "Istanbul Night Cruise",
+    "category": "Nightlife",
+    "cost": 22.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 224,
+    "city": "Istanbul",
+    "name": "Istanbul Speakeasy Bar",
+    "category": "Nightlife",
+    "cost": 49.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 225,
+    "city": "Istanbul",
+    "name": "Istanbul Techno Club",
+    "category": "Nightlife",
+    "cost": 40.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 226,
+    "city": "Istanbul",
+    "name": "Istanbul Wine Tasting",
+    "category": "Nightlife",
+    "cost": 26.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 227,
+    "city": "Istanbul",
+    "name": "Istanbul Karaoke Night",
+    "category": "Nightlife",
+    "cost": 16.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 228,
+    "city": "Istanbul",
+    "name": "Istanbul Casino",
+    "category": "Nightlife",
+    "cost": 20.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 229,
+    "city": "Istanbul",
+    "name": "Istanbul Night Walking Tour",
+    "category": "Nightlife",
+    "cost": 31.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 230,
+    "city": "Istanbul",
+    "name": "Istanbul Concert Arena",
+    "category": "Nightlife",
+    "cost": 36.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 231,
+    "city": "Istanbul",
+    "name": "Istanbul Late Night Diner",
+    "category": "Nightlife",
+    "cost": 31.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 232,
+    "city": "Istanbul",
+    "name": "Istanbul Grand Mall",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 233,
+    "city": "Istanbul",
+    "name": "Istanbul Vintage Flea Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 234,
+    "city": "Istanbul",
+    "name": "Istanbul Boutique Street",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 235,
+    "city": "Istanbul",
+    "name": "Istanbul Designer Outlet",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 236,
+    "city": "Istanbul",
+    "name": "Istanbul Local Craft Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 237,
+    "city": "Istanbul",
+    "name": "Istanbul Antique Shop",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 238,
+    "city": "Istanbul",
+    "name": "Istanbul Souvenir District",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 239,
+    "city": "Istanbul",
+    "name": "Istanbul Farmers Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 240,
+    "city": "Istanbul",
+    "name": "Istanbul Luxury Avenue",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 241,
+    "city": "Istanbul",
+    "name": "Istanbul Electronics Hub",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 242,
+    "city": "Istanbul",
+    "name": "Istanbul Book Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 243,
+    "city": "Istanbul",
+    "name": "Istanbul Artisan Quarter",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 244,
+    "city": "Istanbul",
+    "name": "Istanbul Fashion Square",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 245,
+    "city": "Istanbul",
+    "name": "Istanbul Jewelry Bazaar",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 246,
+    "city": "Istanbul",
+    "name": "Istanbul Spice Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 247,
+    "city": "Istanbul",
+    "name": "Istanbul Thrift Store",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 248,
+    "city": "Istanbul",
+    "name": "Istanbul Pop-up Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 249,
+    "city": "Istanbul",
+    "name": "Istanbul Shoe District",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 250,
+    "city": "Istanbul",
+    "name": "Istanbul Department Store",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 251,
+    "city": "Istanbul",
+    "name": "Istanbul Pedestrian Street",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 252,
+    "city": "Istanbul",
+    "name": "Istanbul Sunday Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 253,
+    "city": "Vienna",
+    "name": "Vienna National Museum",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 254,
+    "city": "Vienna",
+    "name": "Vienna History Museum",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 255,
+    "city": "Vienna",
+    "name": "Vienna Art Gallery",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 256,
+    "city": "Vienna",
+    "name": "Vienna Old Town Tour",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 257,
+    "city": "Vienna",
+    "name": "Vienna Castle Visit",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 258,
+    "city": "Vienna",
+    "name": "Vienna Cathedral",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 259,
+    "city": "Vienna",
+    "name": "Vienna Archaeology Museum",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 260,
+    "city": "Vienna",
+    "name": "Vienna Modern Art Center",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 261,
+    "city": "Vienna",
+    "name": "Vienna War Memorial",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 262,
+    "city": "Vienna",
+    "name": "Vienna Historic Ruins",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 263,
+    "city": "Vienna",
+    "name": "Vienna Heritage Site",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 264,
+    "city": "Vienna",
+    "name": "Vienna Science Museum",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 265,
+    "city": "Vienna",
+    "name": "Vienna Folk Museum",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 266,
+    "city": "Vienna",
+    "name": "Vienna Architecture Tour",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 267,
+    "city": "Vienna",
+    "name": "Vienna Opera House",
+    "category": "Culture",
+    "cost": 15.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 268,
+    "city": "Vienna",
+    "name": "Vienna City Monument",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 269,
+    "city": "Vienna",
+    "name": "Vienna Royal Palace",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 270,
+    "city": "Vienna",
+    "name": "Vienna Historic Library",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 271,
+    "city": "Vienna",
+    "name": "Vienna Classic Theater",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 272,
+    "city": "Vienna",
+    "name": "Vienna Cultural Center",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 273,
+    "city": "Vienna",
+    "name": "Vienna Underground Tour",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 274,
+    "city": "Vienna",
+    "name": "Vienna City Park",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 275,
+    "city": "Vienna",
+    "name": "Vienna River Cruise",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 276,
+    "city": "Vienna",
+    "name": "Vienna Botanical Garden",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 277,
+    "city": "Vienna",
+    "name": "Vienna Forest Hike",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 278,
+    "city": "Vienna",
+    "name": "Vienna Lake Picnic",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 279,
+    "city": "Vienna",
+    "name": "Vienna Hill Viewpoint",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 280,
+    "city": "Vienna",
+    "name": "Vienna Nature Reserve",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 281,
+    "city": "Vienna",
+    "name": "Vienna Coastal Walk",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 282,
+    "city": "Vienna",
+    "name": "Vienna Zoo Visit",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 283,
+    "city": "Vienna",
+    "name": "Vienna Aquarium",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 284,
+    "city": "Vienna",
+    "name": "Vienna Island Tour",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 285,
+    "city": "Vienna",
+    "name": "Vienna Mountain Bike Trail",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 286,
+    "city": "Vienna",
+    "name": "Vienna Waterfall Visit",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 287,
+    "city": "Vienna",
+    "name": "Vienna Sunset Point",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 288,
+    "city": "Vienna",
+    "name": "Vienna Bird Watching",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 289,
+    "city": "Vienna",
+    "name": "Vienna Eco Trail",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 290,
+    "city": "Vienna",
+    "name": "Vienna National Park",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 291,
+    "city": "Vienna",
+    "name": "Vienna Green Valley",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 292,
+    "city": "Vienna",
+    "name": "Vienna Cave Exploration",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 293,
+    "city": "Vienna",
+    "name": "Vienna Wildlife Park",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 294,
+    "city": "Vienna",
+    "name": "Vienna Spring Gardens",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 295,
+    "city": "Vienna",
+    "name": "Vienna Skyline Bar",
+    "category": "Nightlife",
+    "cost": 32.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 296,
+    "city": "Vienna",
+    "name": "Vienna Pub Crawl",
+    "category": "Nightlife",
+    "cost": 31.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 297,
+    "city": "Vienna",
+    "name": "Vienna Underground Club",
+    "category": "Nightlife",
+    "cost": 37.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 298,
+    "city": "Vienna",
+    "name": "Vienna Jazz Lounge",
+    "category": "Nightlife",
+    "cost": 29.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 299,
+    "city": "Vienna",
+    "name": "Vienna Street Food Market",
+    "category": "Nightlife",
+    "cost": 18.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 300,
+    "city": "Vienna",
+    "name": "Vienna Rooftop Party",
+    "category": "Nightlife",
+    "cost": 26.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 301,
+    "city": "Vienna",
+    "name": "Vienna Craft Brewery",
+    "category": "Nightlife",
+    "cost": 16.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 302,
+    "city": "Vienna",
+    "name": "Vienna Cocktail Lounge",
+    "category": "Nightlife",
+    "cost": 46.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 303,
+    "city": "Vienna",
+    "name": "Vienna Night Market",
+    "category": "Nightlife",
+    "cost": 44.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 304,
+    "city": "Vienna",
+    "name": "Vienna Comedy Club",
+    "category": "Nightlife",
+    "cost": 50.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 305,
+    "city": "Vienna",
+    "name": "Vienna Dance Hall",
+    "category": "Nightlife",
+    "cost": 25.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 306,
+    "city": "Vienna",
+    "name": "Vienna Beach Club",
+    "category": "Nightlife",
+    "cost": 28.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 307,
+    "city": "Vienna",
+    "name": "Vienna Night Cruise",
+    "category": "Nightlife",
+    "cost": 19.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 308,
+    "city": "Vienna",
+    "name": "Vienna Speakeasy Bar",
+    "category": "Nightlife",
+    "cost": 35.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 309,
+    "city": "Vienna",
+    "name": "Vienna Techno Club",
+    "category": "Nightlife",
+    "cost": 32.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 310,
+    "city": "Vienna",
+    "name": "Vienna Wine Tasting",
+    "category": "Nightlife",
+    "cost": 29.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 311,
+    "city": "Vienna",
+    "name": "Vienna Karaoke Night",
+    "category": "Nightlife",
+    "cost": 30.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 312,
+    "city": "Vienna",
+    "name": "Vienna Casino",
+    "category": "Nightlife",
+    "cost": 31.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 313,
+    "city": "Vienna",
+    "name": "Vienna Night Walking Tour",
+    "category": "Nightlife",
+    "cost": 21.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 314,
+    "city": "Vienna",
+    "name": "Vienna Concert Arena",
+    "category": "Nightlife",
+    "cost": 42.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 315,
+    "city": "Vienna",
+    "name": "Vienna Late Night Diner",
+    "category": "Nightlife",
+    "cost": 38.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 316,
+    "city": "Vienna",
+    "name": "Vienna Grand Mall",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 317,
+    "city": "Vienna",
+    "name": "Vienna Vintage Flea Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 318,
+    "city": "Vienna",
+    "name": "Vienna Boutique Street",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 319,
+    "city": "Vienna",
+    "name": "Vienna Designer Outlet",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 320,
+    "city": "Vienna",
+    "name": "Vienna Local Craft Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 321,
+    "city": "Vienna",
+    "name": "Vienna Antique Shop",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 322,
+    "city": "Vienna",
+    "name": "Vienna Souvenir District",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 323,
+    "city": "Vienna",
+    "name": "Vienna Farmers Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 324,
+    "city": "Vienna",
+    "name": "Vienna Luxury Avenue",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 325,
+    "city": "Vienna",
+    "name": "Vienna Electronics Hub",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 326,
+    "city": "Vienna",
+    "name": "Vienna Book Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 327,
+    "city": "Vienna",
+    "name": "Vienna Artisan Quarter",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 328,
+    "city": "Vienna",
+    "name": "Vienna Fashion Square",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 329,
+    "city": "Vienna",
+    "name": "Vienna Jewelry Bazaar",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 330,
+    "city": "Vienna",
+    "name": "Vienna Spice Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 331,
+    "city": "Vienna",
+    "name": "Vienna Thrift Store",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 332,
+    "city": "Vienna",
+    "name": "Vienna Pop-up Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 333,
+    "city": "Vienna",
+    "name": "Vienna Shoe District",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 334,
+    "city": "Vienna",
+    "name": "Vienna Department Store",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 335,
+    "city": "Vienna",
+    "name": "Vienna Pedestrian Street",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 336,
+    "city": "Vienna",
+    "name": "Vienna Sunday Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 337,
+    "city": "Warsaw",
+    "name": "Warsaw National Museum",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 338,
+    "city": "Warsaw",
+    "name": "Warsaw History Museum",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 339,
+    "city": "Warsaw",
+    "name": "Warsaw Art Gallery",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 340,
+    "city": "Warsaw",
+    "name": "Warsaw Old Town Tour",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 341,
+    "city": "Warsaw",
+    "name": "Warsaw Castle Visit",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 342,
+    "city": "Warsaw",
+    "name": "Warsaw Cathedral",
+    "category": "Culture",
+    "cost": 15.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 343,
+    "city": "Warsaw",
+    "name": "Warsaw Archaeology Museum",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 344,
+    "city": "Warsaw",
+    "name": "Warsaw Modern Art Center",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 345,
+    "city": "Warsaw",
+    "name": "Warsaw War Memorial",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 346,
+    "city": "Warsaw",
+    "name": "Warsaw Historic Ruins",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 347,
+    "city": "Warsaw",
+    "name": "Warsaw Heritage Site",
+    "category": "Culture",
+    "cost": 20.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 348,
+    "city": "Warsaw",
+    "name": "Warsaw Science Museum",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 349,
+    "city": "Warsaw",
+    "name": "Warsaw Folk Museum",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 350,
+    "city": "Warsaw",
+    "name": "Warsaw Architecture Tour",
+    "category": "Culture",
+    "cost": 25.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 351,
+    "city": "Warsaw",
+    "name": "Warsaw Opera House",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 352,
+    "city": "Warsaw",
+    "name": "Warsaw City Monument",
+    "category": "Culture",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 353,
+    "city": "Warsaw",
+    "name": "Warsaw Royal Palace",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 354,
+    "city": "Warsaw",
+    "name": "Warsaw Historic Library",
+    "category": "Culture",
+    "cost": 15.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 355,
+    "city": "Warsaw",
+    "name": "Warsaw Classic Theater",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 356,
+    "city": "Warsaw",
+    "name": "Warsaw Cultural Center",
+    "category": "Culture",
+    "cost": 5.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 357,
+    "city": "Warsaw",
+    "name": "Warsaw Underground Tour",
+    "category": "Culture",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 358,
+    "city": "Warsaw",
+    "name": "Warsaw City Park",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 359,
+    "city": "Warsaw",
+    "name": "Warsaw River Cruise",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 360,
+    "city": "Warsaw",
+    "name": "Warsaw Botanical Garden",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 361,
+    "city": "Warsaw",
+    "name": "Warsaw Forest Hike",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 362,
+    "city": "Warsaw",
+    "name": "Warsaw Lake Picnic",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 363,
+    "city": "Warsaw",
+    "name": "Warsaw Hill Viewpoint",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 364,
+    "city": "Warsaw",
+    "name": "Warsaw Nature Reserve",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 365,
+    "city": "Warsaw",
+    "name": "Warsaw Coastal Walk",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 366,
+    "city": "Warsaw",
+    "name": "Warsaw Zoo Visit",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 367,
+    "city": "Warsaw",
+    "name": "Warsaw Aquarium",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 368,
+    "city": "Warsaw",
+    "name": "Warsaw Island Tour",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 369,
+    "city": "Warsaw",
+    "name": "Warsaw Mountain Bike Trail",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 370,
+    "city": "Warsaw",
+    "name": "Warsaw Waterfall Visit",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 371,
+    "city": "Warsaw",
+    "name": "Warsaw Sunset Point",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": false
+  },
+  {
+    "id": 372,
+    "city": "Warsaw",
+    "name": "Warsaw Bird Watching",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 373,
+    "city": "Warsaw",
+    "name": "Warsaw Eco Trail",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 374,
+    "city": "Warsaw",
+    "name": "Warsaw National Park",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 375,
+    "city": "Warsaw",
+    "name": "Warsaw Green Valley",
+    "category": "Nature",
+    "cost": 5.0,
+    "duration": 4,
+    "is_indoor": false
+  },
+  {
+    "id": 376,
+    "city": "Warsaw",
+    "name": "Warsaw Cave Exploration",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": false
+  },
+  {
+    "id": 377,
+    "city": "Warsaw",
+    "name": "Warsaw Wildlife Park",
+    "category": "Nature",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 378,
+    "city": "Warsaw",
+    "name": "Warsaw Spring Gardens",
+    "category": "Nature",
+    "cost": 10.0,
+    "duration": 1,
+    "is_indoor": false
+  },
+  {
+    "id": 379,
+    "city": "Warsaw",
+    "name": "Warsaw Skyline Bar",
+    "category": "Nightlife",
+    "cost": 49.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 380,
+    "city": "Warsaw",
+    "name": "Warsaw Pub Crawl",
+    "category": "Nightlife",
+    "cost": 36.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 381,
+    "city": "Warsaw",
+    "name": "Warsaw Underground Club",
+    "category": "Nightlife",
+    "cost": 26.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 382,
+    "city": "Warsaw",
+    "name": "Warsaw Jazz Lounge",
+    "category": "Nightlife",
+    "cost": 33.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 383,
+    "city": "Warsaw",
+    "name": "Warsaw Street Food Market",
+    "category": "Nightlife",
+    "cost": 24.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 384,
+    "city": "Warsaw",
+    "name": "Warsaw Rooftop Party",
+    "category": "Nightlife",
+    "cost": 35.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 385,
+    "city": "Warsaw",
+    "name": "Warsaw Craft Brewery",
+    "category": "Nightlife",
+    "cost": 40.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 386,
+    "city": "Warsaw",
+    "name": "Warsaw Cocktail Lounge",
+    "category": "Nightlife",
+    "cost": 50.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 387,
+    "city": "Warsaw",
+    "name": "Warsaw Night Market",
+    "category": "Nightlife",
+    "cost": 46.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 388,
+    "city": "Warsaw",
+    "name": "Warsaw Comedy Club",
+    "category": "Nightlife",
+    "cost": 34.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 389,
+    "city": "Warsaw",
+    "name": "Warsaw Dance Hall",
+    "category": "Nightlife",
+    "cost": 24.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 390,
+    "city": "Warsaw",
+    "name": "Warsaw Beach Club",
+    "category": "Nightlife",
+    "cost": 28.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 391,
+    "city": "Warsaw",
+    "name": "Warsaw Night Cruise",
+    "category": "Nightlife",
+    "cost": 38.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 392,
+    "city": "Warsaw",
+    "name": "Warsaw Speakeasy Bar",
+    "category": "Nightlife",
+    "cost": 27.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 393,
+    "city": "Warsaw",
+    "name": "Warsaw Techno Club",
+    "category": "Nightlife",
+    "cost": 46.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 394,
+    "city": "Warsaw",
+    "name": "Warsaw Wine Tasting",
+    "category": "Nightlife",
+    "cost": 44.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 395,
+    "city": "Warsaw",
+    "name": "Warsaw Karaoke Night",
+    "category": "Nightlife",
+    "cost": 37.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 396,
+    "city": "Warsaw",
+    "name": "Warsaw Casino",
+    "category": "Nightlife",
+    "cost": 28.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 397,
+    "city": "Warsaw",
+    "name": "Warsaw Night Walking Tour",
+    "category": "Nightlife",
+    "cost": 18.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 398,
+    "city": "Warsaw",
+    "name": "Warsaw Concert Arena",
+    "category": "Nightlife",
+    "cost": 27.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 399,
+    "city": "Warsaw",
+    "name": "Warsaw Late Night Diner",
+    "category": "Nightlife",
+    "cost": 36.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 400,
+    "city": "Warsaw",
+    "name": "Warsaw Grand Mall",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 401,
+    "city": "Warsaw",
+    "name": "Warsaw Vintage Flea Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 402,
+    "city": "Warsaw",
+    "name": "Warsaw Boutique Street",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 403,
+    "city": "Warsaw",
+    "name": "Warsaw Designer Outlet",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 404,
+    "city": "Warsaw",
+    "name": "Warsaw Local Craft Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 405,
+    "city": "Warsaw",
+    "name": "Warsaw Antique Shop",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 406,
+    "city": "Warsaw",
+    "name": "Warsaw Souvenir District",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 1,
+    "is_indoor": true
+  },
+  {
+    "id": 407,
+    "city": "Warsaw",
+    "name": "Warsaw Farmers Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 408,
+    "city": "Warsaw",
+    "name": "Warsaw Luxury Avenue",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 409,
+    "city": "Warsaw",
+    "name": "Warsaw Electronics Hub",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 410,
+    "city": "Warsaw",
+    "name": "Warsaw Book Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 411,
+    "city": "Warsaw",
+    "name": "Warsaw Artisan Quarter",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 412,
+    "city": "Warsaw",
+    "name": "Warsaw Fashion Square",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 413,
+    "city": "Warsaw",
+    "name": "Warsaw Jewelry Bazaar",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 414,
+    "city": "Warsaw",
+    "name": "Warsaw Spice Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 415,
+    "city": "Warsaw",
+    "name": "Warsaw Thrift Store",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 416,
+    "city": "Warsaw",
+    "name": "Warsaw Pop-up Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  },
+  {
+    "id": 417,
+    "city": "Warsaw",
+    "name": "Warsaw Shoe District",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 3,
+    "is_indoor": true
+  },
+  {
+    "id": 418,
+    "city": "Warsaw",
+    "name": "Warsaw Department Store",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 419,
+    "city": "Warsaw",
+    "name": "Warsaw Pedestrian Street",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 4,
+    "is_indoor": true
+  },
+  {
+    "id": 420,
+    "city": "Warsaw",
+    "name": "Warsaw Sunday Market",
+    "category": "Shopping",
+    "cost": 0.0,
+    "duration": 2,
+    "is_indoor": true
+  }
+]
